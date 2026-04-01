@@ -1,0 +1,61 @@
+
+global
+    log /dev/log local0
+    maxconn 20000
+    user haproxy
+    group haproxy
+    daemon
+    stats socket /run/haproxy/admin.sock mode 660 level admin
+
+defaults
+    log     global
+    mode    tcp
+    option  tcplog
+    timeout connect 5s
+    timeout client  30m
+    timeout server  30m
+
+# Stats Dashboard: http://158.160.240.162:8080/stats (admin/admin)
+listen stats
+    bind *:8080
+    mode http
+    stats enable
+    stats uri /stats
+    stats refresh 5s
+    stats show-node
+    stats admin if TRUE
+
+# 1. Frontend for PgBouncer (Your pgbench target)
+# Balances between your two poolers on 6432
+listen pgbouncer_pool
+    bind *:6432
+    mode tcp
+    balance roundrobin
+    server pgb1 10.131.0.35:6432 check
+    server pgb2 10.131.0.34:6432 check
+
+# 2. Frontend for Postgres (Used by PgBouncer internally)
+# Only routes to the node where Patroni API returns HTTP 200
+listen postgres_leader
+    bind *:5432
+    mode tcp
+    option httpchk
+    http-check expect status 200
+    default-server inter 3s fall 3 rise 2 on-marked-down shutdown-sessions
+    server master    10.131.0.39:5432 check port 8008
+    server replica-1 10.131.0.16:5432 check port 8008
+    server replica-2 10.131.0.8:5432  check port 8008
+    server replica-3 10.131.0.23:5432 check port 8008
+
+
+# 3. Dedicated Frontend for Replicas (Read-Only)
+listen postgres_replicas
+    bind *:5001
+    mode tcp
+    balance roundrobin
+    option httpchk GET /replica
+    http-check expect status 200
+    default-server inter 3s fall 3 rise 2
+    server replica-1 10.131.0.16:5432 check port 8008
+    server replica-2 10.131.0.8:5432  check port 8008
+    server replica-3 10.131.0.23:5432 check port 8008

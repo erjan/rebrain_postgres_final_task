@@ -1,0 +1,38 @@
+
+scope: pg-cluster
+name: master
+tags:
+  nosync: false
+  failover_priority: 80
+  nofailover: false
+namespace: /service/
+restapi:
+  listen: 0.0.0.0:8008
+  connect_address: 10.131.0.39:8008
+etcd3:
+  hosts: 10.131.0.32:2379,10.131.0.5:2379,10.131.0.38:2379
+bootstrap:
+  dcs:
+    ttl: 30
+    loop_wait: 10
+    retry_timeout: 10
+    postgresql:
+      use_pg_rewind: true
+      parameters:
+        wal_level: replica
+        hot_standby: "on"
+  initdb:
+  - encoding: UTF8
+  - data-checksums
+  pg_hba:
+  - host replication replicator 0.0.0.0/0 md5
+  - host all all 0.0.0.0/0 md5
+  - local all all trust
+postgresql:
+  listen: 0.0.0.0:5432
+  connect_address: 10.131.0.39:5432
+  data_dir: /var/lib/postgresql/16/main
+  bin_dir: /usr/lib/postgresql/16/bin
+  authentication:
+    superuser: {username: postgres, password: postgrespassword}
+    replication: {username: replicator, password: replpass}

@@ -1,0 +1,82 @@
+user@psql-op-14-haproxy-cwffb:~$ # Follow HAProxy logs
+sudo tail -f /var/log/haproxy.log
+Mar 27 19:21:03 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:20:58.592] stats stats/<STATS> 0/0/5309 41224 LR 12/1/0/0/0 0/0
+Mar 27 19:21:09 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:03.901] stats stats/<STATS> 0/0/5352 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:14 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:09.252] stats stats/<STATS> 0/0/5358 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:19 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:14.611] stats stats/<STATS> 0/0/5278 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:25 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:19.889] stats stats/<STATS> 0/0/5202 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:29 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:40102 [27/Mar/2026:19:20:24.109] postgres_leader postgres_leader/replica-1 1/0/65741 223 -- 12/11/10/10/0 0/0
+Mar 27 19:21:30 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:25.091] stats stats/<STATS> 0/0/5325 41225 LR 12/1/0/0/0 0/0
+Mar 27 19:21:35 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:30.416] stats stats/<STATS> 0/0/5284 41225 LR 12/1/0/0/0 0/0
+Mar 27 19:21:40 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:35.701] stats stats/<STATS> 0/0/5240 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:46 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:40.941] stats stats/<STATS> 0/0/5311 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:51 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:46.251] stats stats/<STATS> 0/0/5289 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:21:52 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:51680 [27/Mar/2026:19:21:29.906] postgres_leader postgres_leader/replica-1 1/0/22931 222 -- 12/11/10/10/0 0/0
+Mar 27 19:21:56 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:51.540] stats stats/<STATS> 0/0/5338 41225 LR 12/1/0/0/0 0/0
+Mar 27 19:22:02 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:21:56.878] stats stats/<STATS> 0/0/5284 41224 LR 12/1/0/0/0 0/0
+Mar 27 19:22:07 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:02.162] stats stats/<STATS> 0/0/5278 41224 LR 12/1/0/0/0 0/0
+Mar 27 19:22:12 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:07.441] stats stats/<STATS> 0/0/5281 41227 LR 12/1/0/0/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39972 [27/Mar/2026:19:20:48.364] postgres_leader postgres_leader/replica-1 1/0/85185 386035 -- 12/11/10/10/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39996 [27/Mar/2026:19:20:48.415] postgres_leader postgres_leader/replica-1 1/0/85137 380208 -- 11/10/9/9/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:40006 [27/Mar/2026:19:20:48.430] postgres_leader postgres_leader/replica-1 1/0/85125 385784 -- 10/9/8/8/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:40012 [27/Mar/2026:19:20:48.446] postgres_leader postgres_leader/replica-1 1/0/85111 384491 -- 9/8/7/7/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39964 [27/Mar/2026:19:20:48.351] postgres_leader postgres_leader/replica-1 1/0/85207 386787 -- 8/7/6/6/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39990 [27/Mar/2026:19:20:48.403] postgres_leader postgres_leader/replica-1 1/0/85157 382213 -- 7/6/5/5/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39952 [27/Mar/2026:19:20:48.339] postgres_leader postgres_leader/replica-1 1/0/85226 379280 -- 6/5/4/4/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39984 [27/Mar/2026:19:20:48.376] postgres_leader postgres_leader/replica-1 1/0/85190 384153 -- 5/4/3/3/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:34928 [27/Mar/2026:19:19:09.607] postgres_leader postgres_leader/replica-1 1/0/183961 384659 -- 4/3/2/2/0 0/0
+Mar 27 19:22:13 fv45poqcv967sod42qnc haproxy[7349]: 10.131.0.35:39986 [27/Mar/2026:19:20:48.389] postgres_leader postgres_leader/replica-1 1/0/85179 384060 -- 3/2/1/1/0 0/0
+Mar 27 19:22:14 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:36578 [27/Mar/2026:19:21:52.892] postgres_leader postgres_leader/replica-1 1/0/22049 1 -- 2/1/0/0/0 0/0
+Mar 27 19:22:17 fv45poqcv967sod42qnc haproxy[7349]: [WARNING]  (7349) : Server postgres_leader/master is UP, reason: Layer7 check passed, code: 200, check duration: 2ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+Mar 27 19:22:17 fv45poqcv967sod42qnc haproxy[7349]: Server postgres_leader/master is UP, reason: Layer7 check passed, code: 200, check duration: 2ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+Mar 27 19:22:18 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:44564 [27/Mar/2026:19:22:14.994] postgres_leader postgres_leader/replica-1 1/-1/3007 0 SC 2/1/0/0/3 0/0
+Mar 27 19:22:18 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:12.722] stats stats/<STATS> 0/0/5320 41236 LR 1/1/0/0/0 0/0
+Mar 27 19:22:20 fv45poqcv967sod42qnc haproxy[7349]: [WARNING]  (7349) : Server postgres_leader/replica-1 is DOWN, reason: Layer4 connection problem, info: "Connection refused", check duration: 0ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Mar 27 19:22:20 fv45poqcv967sod42qnc haproxy[7349]: Server postgres_leader/replica-1 is DOWN, reason: Layer4 connection problem, info: "Connection refused", check duration: 0ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Mar 27 19:22:23 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:18.042] stats stats/<STATS> 0/0/5299 41218 LR 1/1/0/0/0 0/0
+Mar 27 19:22:28 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:23.341] stats stats/<STATS> 0/0/5309 41221 LR 1/1/0/0/0 0/0
+Mar 27 19:22:33 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:28.651] stats stats/<STATS> 0/0/5250 41222 LR 1/1/0/0/0 0/0
+Mar 27 19:22:39 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:33.901] stats stats/<STATS> 0/0/5311 41218 LR 2/1/0/0/0 0/0
+Mar 27 19:22:44 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:39.212] stats stats/<STATS> 0/0/5279 41218 LR 2/1/0/0/0 0/0
+Mar 27 19:22:49 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:44.491] stats stats/<STATS> 0/0/5289 41220 LR 2/1/0/0/0 0/0
+Mar 27 19:22:55 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:49.781] stats stats/<STATS> 0/0/5260 41219 LR 2/1/0/0/0 0/0
+Mar 27 19:22:59 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:45606 [27/Mar/2026:19:22:36.743] postgres_leader postgres_leader/master 1/0/22818 223 -- 2/1/0/0/0 0/0
+Mar 27 19:23:00 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:22:55.041] stats stats/<STATS> 0/0/5280 41214 LR 2/1/0/0/0 0/0
+Mar 27 19:23:05 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:00.322] stats stats/<STATS> 0/0/5279 41215 LR 2/1/0/0/0 0/0
+Mar 27 19:23:10 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:05.601] stats stats/<STATS> 0/0/5290 41220 LR 2/1/0/0/0 0/0
+Mar 27 19:23:16 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:10.891] stats stats/<STATS> 0/0/5280 41220 LR 2/1/0/0/0 0/0
+Mar 27 19:23:21 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:16.171] stats stats/<STATS> 0/0/5290 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:23:23 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:43912 [27/Mar/2026:19:22:59.615] postgres_leader postgres_leader/master 1/0/23409 222 -- 2/1/0/0/0 0/0
+Mar 27 19:23:26 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:21.461] stats stats/<STATS> 0/0/5290 41221 LR 2/1/0/0/0 0/0
+Mar 27 19:23:32 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:26.752] stats stats/<STATS> 0/0/5280 41224 LR 2/1/0/0/0 0/0
+Mar 27 19:23:37 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:32.031] stats stats/<STATS> 0/0/5260 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:23:42 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:37.291] stats stats/<STATS> 0/0/5280 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:23:47 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:42.571] stats stats/<STATS> 0/0/5279 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:23:53 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:47.851] stats stats/<STATS> 0/0/5278 41225 LR 2/1/0/0/0 0/0
+Mar 27 19:23:58 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:53.129] stats stats/<STATS> 0/0/5272 41225 LR 2/1/0/0/0 0/0
+Mar 27 19:24:03 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:23:58.401] stats stats/<STATS> 0/0/5290 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:24:08 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:03.691] stats stats/<STATS> 0/0/5239 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:24:14 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:08.931] stats stats/<STATS> 0/0/5331 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:24:19 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:14.262] stats stats/<STATS> 0/0/5279 41224 LR 2/1/0/0/0 0/0
+Mar 27 19:24:24 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:19.541] stats stats/<STATS> 0/0/5290 41225 LR 2/1/0/0/0 0/0
+Mar 27 19:24:30 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:24.832] stats stats/<STATS> 0/0/5309 41228 LR 2/1/0/0/0 0/0
+Mar 27 19:24:35 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:30.141] stats stats/<STATS> 0/0/5310 41230 LR 2/1/0/0/0 0/0
+Mar 27 19:24:40 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:35.451] stats stats/<STATS> 0/0/5339 41230 LR 2/1/0/0/0 0/0
+Mar 27 19:24:46 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:40.791] stats stats/<STATS> 0/0/5273 41230 LR 2/1/0/0/0 0/0
+Mar 27 19:24:50 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:51238 [27/Mar/2026:19:23:23.076] postgres_leader postgres_leader/master 1/0/87400 238 -- 2/1/0/0/0 0/0
+Mar 27 19:24:51 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:46.064] stats stats/<STATS> 0/0/5328 41221 LR 2/1/0/0/0 0/0
+Mar 27 19:24:56 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:51.392] stats stats/<STATS> 0/0/5337 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:25:01 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:24:56.729] stats stats/<STATS> 0/0/5241 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:25:07 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:01.971] stats stats/<STATS> 0/0/5321 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:25:12 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:07.291] stats stats/<STATS> 0/0/5279 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:25:17 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:12.571] stats stats/<STATS> 0/0/5290 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:25:23 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:17.861] stats stats/<STATS> 0/0/5279 41223 LR 2/1/0/0/0 0/0
+Mar 27 19:25:28 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:23.139] stats stats/<STATS> 0/0/5310 41225 LR 2/1/0/0/0 0/0
+Mar 27 19:25:33 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:28.449] stats stats/<STATS> 0/0/5241 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:25:35 fv45poqcv967sod42qnc haproxy[7349]: 46.19.137.194:60500 [27/Mar/2026:19:24:50.530] postgres_leader postgres_leader/master 1/0/44593 237 -- 2/1/0/0/0 0/0
+Mar 27 19:25:38 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:33.691] stats stats/<STATS> 0/0/5270 41224 LR 2/1/0/0/0 0/0
+Mar 27 19:25:44 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:38.962] stats stats/<STATS> 0/0/5310 41224 LR 2/1/0/0/0 0/0
+Mar 27 19:25:49 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:44.272] stats stats/<STATS> 0/0/5221 41226 LR 2/1/0/0/0 0/0
+Mar 27 19:25:54 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:49.493] stats stats/<STATS> 0/0/5338 41225 LR 2/1/0/0/0 0/0
+Mar 27 19:26:00 fv45poqcv967sod42qnc haproxy[7349]: 188.247.198.179:58456 [27/Mar/2026:19:25:54.831] stats stats/<STATS> 0/0/5312 41222 LR 2/1/0/0/0 0/0
+

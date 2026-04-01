@@ -1,0 +1,11 @@
+
+
+
+# Connect to postgres
+sudo -u postgres psql
+
+# Run these inside the psql prompt:
+CREATE DATABASE rebrain_courses_db;
+CREATE USER rebrain_admin WITH PASSWORD 'rebrain'; 
+GRANT ALL PRIVILEGES ON DATABASE rebrain_courses_db TO rebrain_admin;
+\q

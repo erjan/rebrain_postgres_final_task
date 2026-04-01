@@ -1,0 +1,21 @@
+
+scope: pg-cluster
+name: replica-2
+tags:
+  nosync: true
+  failover_priority: 50
+  nofailover: false
+namespace: /service/
+restapi:
+  listen: 0.0.0.0:8008
+  connect_address: 10.131.0.8:8008
+etcd3:
+  hosts: 10.131.0.32:2379,10.131.0.5:2379,10.131.0.38:2379
+postgresql:
+  listen: 0.0.0.0:5432
+  connect_address: 10.131.0.8:5432
+  data_dir: /var/lib/postgresql/16/main
+  bin_dir: /usr/lib/postgresql/16/bin
+  authentication:
+    superuser: {username: postgres, password: postgrespassword}
+    replication: {username: replicator, password: replpass}

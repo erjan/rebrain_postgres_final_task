@@ -1,0 +1,89 @@
+vm	psql-op-14-haproxy
+id: fv45poqcv967sod42qnc
+name: psql-op-14-haproxy-cwffb
+ipv4_address: 158.160.240.162
+internal_address: 10.131.0.19
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-etcd-1
+id: fv49uchu8c8roj9ehtkr
+name: psql-op-14-etcd-1-wdzry
+ipv4_address: 84.201.169.142
+internal_address: 10.131.0.32
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-etcd-2
+id: fv4t4ne73k9s611s5u7q
+name: psql-op-14-etcd-2-fphbr
+ipv4_address: 158.160.221.4
+internal_address: 10.131.0.5
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-etcd-3
+id: fv4f53ck0dfb78n9899a
+name: psql-op-14-etcd-3-kwmbl
+ipv4_address: 158.160.173.38
+internal_address: 10.131.0.38
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-pgbouncer-1
+id: fv4o12o4efg7m22atacr
+name: psql-op-14-pgbouncer-1-okyod
+ipv4_address: 158.160.207.193
+internal_address: 10.131.0.35
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-pgbouncer-2
+id: fv4mib0t38obfohn4ha8
+name: psql-op-14-pgbouncer-2-gnktz
+ipv4_address: 158.160.234.251
+internal_address: 10.131.0.34
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-master
+id: fv4urqbcrdava9pcahdc
+name: psql-op-14-master-rcdjw
+ipv4_address: 158.160.235.50
+internal_address: 10.131.0.39
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-replica-1
+id: fv40qicidijp9qpo1kva
+name: psql-op-14-replica-1-tbddn
+ipv4_address: 158.160.206.250
+internal_address: 10.131.0.16
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-replica-2
+id: fv4i96kch1a9asa2bdr3
+name: psql-op-14-replica-2-bvlvi
+ipv4_address: 158.160.180.121
+internal_address: 10.131.0.8
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0
+
+	vm	psql-op-14-replica-3
+id: fv4ll2kbhmb1bfek1aut
+name: psql-op-14-replica-3-ihnak
+ipv4_address: 158.160.148.72
+internal_address: 10.131.0.23
+username: user
+password: agqmfac
+subnet_id: fl8sm98hifp3gunro8k0

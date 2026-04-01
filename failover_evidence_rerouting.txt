@@ -1,0 +1,169 @@
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]: 2026-03-27 19:21:24.743 UTC [32912] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]: 2026-03-27 19:21:24.743 UTC [32912] STATEMENT:
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]:                         SELECT
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]:                                 COUNT(*) AS segments,
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]:                                 SUM(size) AS size
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]:                         FROM pg_ls_waldir()
+Mar 27 19:21:24 psql-op-14-replica-2-bvlvi patroni[32912]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32870]: 2026-03-27 19:21:29.211 UTC [32870] FATAL:  password authentication failed for user "postgres"
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32870]: 2026-03-27 19:21:29.211 UTC [32870] DETAIL:  Connection matched file "/var/lib/postgresql/16/main/pg_hba.conf" line 129: "host all all 0.0.0.0/0 md5"
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:29.737 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:29.737 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:29.737 UTC [9023] STATEMENT:
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]: 2026-03-27 19:21:29.740 UTC [32919] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]: 2026-03-27 19:21:29.740 UTC [32919] STATEMENT:
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]:                         SELECT
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]:                                 COUNT(*) AS segments,
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]:                                 SUM(size) AS size
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]:                         FROM pg_ls_waldir()
+Mar 27 19:21:29 psql-op-14-replica-2-bvlvi patroni[32919]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:33 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:21:33,668 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:34.737 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:34.737 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:34.737 UTC [9023] STATEMENT:
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]: 2026-03-27 19:21:34.747 UTC [32928] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]: 2026-03-27 19:21:34.747 UTC [32928] STATEMENT:
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]:                         SELECT
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]:                                 COUNT(*) AS segments,
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]:                                 SUM(size) AS size
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]:                         FROM pg_ls_waldir()
+Mar 27 19:21:34 psql-op-14-replica-2-bvlvi patroni[32928]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:39.738 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:39.738 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:39.738 UTC [9023] STATEMENT:
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]: 2026-03-27 19:21:39.749 UTC [32932] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]: 2026-03-27 19:21:39.749 UTC [32932] STATEMENT:
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]:                         SELECT
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]:                                 COUNT(*) AS segments,
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]:                                 SUM(size) AS size
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]:                         FROM pg_ls_waldir()
+Mar 27 19:21:39 psql-op-14-replica-2-bvlvi patroni[32932]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:43 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:21:43,755 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]: 2026-03-27 19:21:44.738 UTC [32937] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]: 2026-03-27 19:21:44.738 UTC [32937] STATEMENT:
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]:                         SELECT
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]:                                 COUNT(*) AS segments,
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]:                                 SUM(size) AS size
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]:                         FROM pg_ls_waldir()
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[32937]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:44.741 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:44.741 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:44.741 UTC [9023] STATEMENT:
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:44 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:49.739 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:49.739 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:49.739 UTC [9023] STATEMENT:
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]: 2026-03-27 19:21:49.743 UTC [32945] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]: 2026-03-27 19:21:49.743 UTC [32945] STATEMENT:
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]:                         SELECT
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]:                                 COUNT(*) AS segments,
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]:                                 SUM(size) AS size
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]:                         FROM pg_ls_waldir()
+Mar 27 19:21:49 psql-op-14-replica-2-bvlvi patroni[32945]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:53 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:21:53,666 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:54.745 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:54.745 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:54.745 UTC [9023] STATEMENT:
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]: 2026-03-27 19:21:54.748 UTC [32950] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]: 2026-03-27 19:21:54.748 UTC [32950] STATEMENT:
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]:                         SELECT
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]:                                 COUNT(*) AS segments,
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]:                                 SUM(size) AS size
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]:                         FROM pg_ls_waldir()
+Mar 27 19:21:54 psql-op-14-replica-2-bvlvi patroni[32950]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:59.737 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:59.737 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:21:59.737 UTC [9023] STATEMENT:
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]: 2026-03-27 19:21:59.745 UTC [32957] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]: 2026-03-27 19:21:59.745 UTC [32957] STATEMENT:
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]:                         SELECT
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]:                                 COUNT(*) AS segments,
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]:                                 SUM(size) AS size
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]:                         FROM pg_ls_waldir()
+Mar 27 19:21:59 psql-op-14-replica-2-bvlvi patroni[32957]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:22:03 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:03,667 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:04.738 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:04.738 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:04.738 UTC [9023] STATEMENT:
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]: 2026-03-27 19:22:04.745 UTC [32963] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]: 2026-03-27 19:22:04.745 UTC [32963] STATEMENT:
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]:                         SELECT
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]:                                 COUNT(*) AS segments,
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]:                                 SUM(size) AS size
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]:                         FROM pg_ls_waldir()
+Mar 27 19:22:04 psql-op-14-replica-2-bvlvi patroni[32963]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:09.737 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:09.737 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:09.737 UTC [9023] STATEMENT:
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]: 2026-03-27 19:22:09.738 UTC [32967] ERROR:  permission denied for function pg_ls_waldir
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]: 2026-03-27 19:22:09.738 UTC [32967] STATEMENT:
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]:                         SELECT
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]:                                 COUNT(*) AS segments,
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]:                                 SUM(size) AS size
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]:                         FROM pg_ls_waldir()
+Mar 27 19:22:09 psql-op-14-replica-2-bvlvi patroni[32967]:                         WHERE name ~ '^[0-9A-F]{24}$'
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[32947]: 2026-03-27 19:22:13.282 UTC [32947] FATAL:  password authentication failed for user "postgres"
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[32947]: 2026-03-27 19:22:13.282 UTC [32947] DETAIL:  Connection matched file "/var/lib/postgresql/16/main/pg_hba.conf" line 129: "host all all 0.0.0.0/0 md5"
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[18577]: 2026-03-27 19:22:13.561 UTC [18577] FATAL:  could not receive data from WAL stream: FATAL:  terminating connection due to administrator command
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[9008]: 2026-03-27 19:22:13.562 UTC [9008] LOG:  record with incorrect prev-link D05FA00/180B0200 at 0/7D56E9E0
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[32972]: 2026-03-27 19:22:13.597 UTC [32972] FATAL:  could not connect to the primary server: connection to server at "10.131.0.16", port 5432 failed: FATAL:  the database system is shutting down
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[9008]: 2026-03-27 19:22:13.597 UTC [9008] LOG:  waiting for WAL to become available at 0/7D56E9F8
+Mar 27 19:22:13 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:13,633 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,259 INFO: no action. I am (replica-2), a secondary, and following a leader (replica-1)
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,268 INFO: Got response from master http://10.131.0.39:8008/patroni: {"state": "running", "postmaster_start_time": "2026-03-27 18:36:07.278973+00:00", "role": "replica", "server_version": 160013, "xlog": {"received_location": 2102847968, "replayed_location": 2102847968, "replayed_timestamp": "2026-03-27 19:22:13.527888+00:00", "paused": false}, "timeline": 5, "cluster_unlocked": true, "dcs_last_seen": 1774639334, "tags": {"failover_priority": 80, "nofailover": false}, "database_system_identifier": "7621889639842911264", "patroni": {"version": "4.1.0", "scope": "pg-cluster", "name": "master"}}
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,284 WARNING: Request failed to replica-1: GET http://10.131.0.16:8008/patroni (HTTPConnectionPool(host='10.131.0.16', port=8008): Max retries exceeded with url: /patroni (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))))
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,284 INFO: master has equally tolerable WAL position and priority 80, while this node has priority 50
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32980]: server signaled
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.299 UTC [9004] LOG:  received SIGHUP, reloading configuration files
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.305 UTC [9004] LOG:  parameter "primary_conninfo" removed from configuration file, reset to default
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.305 UTC [9004] LOG:  parameter "primary_slot_name" removed from configuration file, reset to default
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9008]: 2026-03-27 19:22:14.309 UTC [9008] LOG:  waiting for WAL to become available at 0/7D002000
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,375 INFO: following a different leader because i am not the healthiest node
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,376 INFO: Lock owner: master; I am replica-2
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,380 INFO: Local timeline=5 lsn=0/7D56E9E0
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32985]: server signaled
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.384 UTC [9004] LOG:  received SIGHUP, reloading configuration files
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.385 UTC [9004] LOG:  parameter "primary_conninfo" changed to "dbname=postgres user=replicator passfile=/var/lib/postgresql/pgpass host=10.131.0.39 port=5432 sslmode=prefer application_name=replica-2 gssencmode=prefer channel_binding=prefer"
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9004]: 2026-03-27 19:22:14.385 UTC [9004] LOG:  parameter "primary_slot_name" changed to "replica_2"
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32987]: 2026-03-27 19:22:14.402 UTC [32987] LOG:  started streaming WAL from primary at 0/7D000000 on timeline 5
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[8985]: 2026-03-27 19:22:14,435 INFO: no action. I am (replica-2), a secondary, and following a leader (master)
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32987]: 2026-03-27 19:22:14.504 UTC [32987] LOG:  replication terminated by primary server
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32987]: 2026-03-27 19:22:14.504 UTC [32987] DETAIL:  End of WAL reached on timeline 5 at 0/7D56E9E0.
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32987]: 2026-03-27 19:22:14.505 UTC [32987] LOG:  fetching timeline history file for timeline 6 from primary server
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9008]: 2026-03-27 19:22:14.513 UTC [9008] LOG:  new target timeline is 6
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32987]: 2026-03-27 19:22:14.513 UTC [32987] LOG:  restarted WAL streaming at 0/7D000000 on timeline 6
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:14.737 UTC [9023] ERROR:  recovery is in progress
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:14.737 UTC [9023] HINT:  WAL control functions cannot be executed during recovery.
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]: 2026-03-27 19:22:14.737 UTC [9023] STATEMENT:
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]:                                 SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]:                                 FROM pg_replication_slots
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[9023]:
+Mar 27 19:22:14 psql-op-14-replica-2-bvlvi patroni[32990]: 2026-03-27 19:22:14.744 UTC [32990] ERROR:  permission denied for function pg_ls_waldir
